@@ -1,0 +1,23 @@
+{
+  "name": "fieldwork-foundry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "three": "^0.188.0",
+    "three-stdlib": "^2.36.1"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^143.0.4",
+    "playwright-core": "^1.58.2",
+    "vite": "^8.4.6"
+  }
+}
